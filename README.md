@@ -1,0 +1,1 @@
+# 09-Linear-Regression-dengan-Python-24523063-Rifqi-24523008-Ridho
